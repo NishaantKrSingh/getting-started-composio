@@ -1,0 +1,20 @@
+{
+  "name": "composio",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@composio/core": "^0.6.0",
+    "@composio/google": "^0.6.0",
+    "@google/genai": "^1.38.0",
+    "@types/node": "^25.1.0",
+    "typescript": "^5.9.3"
+  }
+}
